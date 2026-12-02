@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nightjar Lagoon</title>
+<meta name="description" content="Nightjar Lagoon - a living 3D dusk scene built with Babylon.js: ten bird species that fish, hunt, roll and perch, a real-time sky, mountains, forest and lake.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="Nightjar Lagoon">
+<meta property="og:description" content="A living 3D scene of birds at dusk, built with Babylon.js.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1230'/%3E%3Cpath d='M3 18Q10 7 16 17Q22 7 29 18Q22 14 16 23Q10 14 3 18Z' fill='%23ffb972'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="tags"></div>
+<div id="loading">Loading the lagoon&hellip;</div>
+<div id="err"></div>
+<div id="intro"><div class="card"><h1>Nightjar Lagoon</h1><p>A living 3D dusk scene. Ten species of birds hunt, dive, roll and preen on their own while the sky turns from sunset to starlight. Click any bird to ride along.</p><button id="enter">ENTER THE LAGOON</button><small>sound and music on &middot; best on desktop &middot; press H to hide the interface</small></div></div>
+<div id="title" class="p"><h1>Nightjar Lagoon</h1><small>dusk flock &middot; Babylon.js</small></div>
+<div id="hud" class="p"></div>
+<div id="roster" class="p"></div>
+<div id="panel" class="p"></div>
+<div id="status">perched</div>
+<button id="launch">LIFT OFF</button>
+<div id="hint">Click a bird, its tag, or the Flock list to follow &middot; 1-9 pick &middot; [ ] or &larr; &rarr; cycle &middot; Esc release<br>click lake = bait &middot; Space launch/return &middot; drag = look &middot; wheel = zoom &middot; C camera &middot; L labels &middot; T trails &middot; M sound/music &middot; P pause &middot; H hide UI</div>
+<script src="babylon.js"></script>
+<script src="terrain.js"></script>
+<script src="sim.js"></script>
+<script src="world.js"></script>
+<script src="birds3d.js"></script>
+<script src="audio.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
